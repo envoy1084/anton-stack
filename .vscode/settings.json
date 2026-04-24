@@ -9,5 +9,8 @@
   },
   "js/ts.tsdk.path": "node_modules/typescript/lib",
   "tailwindCSS.classAttributes": ["class", "className", "ngClass", "tw", "class:list"],
-  "tailwindCSS.classFunctions": ["tw", "clsx", "cva"]
+  "tailwindCSS.classFunctions": ["tw", "clsx", "cva"],
+  "[jsonc]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  }
 }

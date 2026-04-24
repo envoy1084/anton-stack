@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'unsafe-inline' file:; style-src 'self' 'unsafe-inline';"
+    />
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+        background-color: rgba(0, 0, 0, 0.8);
+        color: white;
+        font-family: system-ui, sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        border-radius: 10px;
+        -webkit-app-region: drag;
+      }
+      .recording-indicator {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: bold;
+      }
+      .red-dot {
+        width: 12px;
+        height: 12px;
+        background-color: red;
+        border-radius: 50%;
+        animation: pulse 1s infinite;
+      }
+      @keyframes pulse {
+        0% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.5;
+        }
+        100% {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="recording-indicator">
+      <div class="red-dot"></div>
+      Recording...
+    </div>
+    <script type="module" src="../dist/renderer.js"></script>
+  </body>
+</html>
